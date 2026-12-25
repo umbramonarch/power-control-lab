@@ -1,4 +1,4 @@
-# Digital-Control Monorepo
+# Power-Control Lab Monorepo
 
 ## Stack
 - **Language & Runtime:** Python 3.12 (`uv` only, never `pip`), Starlark specs (`starlark-pyo3`), C99 firmware (MinGW GCC), SIMBA (`aesim.simba`), Starlette + SSE, plain ES modules + Plotly + KaTeX (offline).
